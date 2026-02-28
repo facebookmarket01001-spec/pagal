@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStore | Premium E-Commerce</title>
+    <meta name="description"
+        content="Discover the latest trending products at LuxeStore. Best quality and premium design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Transparent Glassmorphism Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-gem"></i> Luxe<span>Store</span>
+            </a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#categories">Shop</a></li>
+                    <li><a href="#trending">Trending</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-search"></i></button>
+                <button class="icon-btn" aria-label="Account"><i class="fa-regular fa-user"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                    <span class="cart-badge">3</span>
+                </button>
+                <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">New Collection 2026</span>
+                <h1>Discover Next-Gen <br><span class="gradient-text">Trending Fashion</span></h1>
+                <p>Elevate your style with our premium, high-quality products. Designed for the modern trendsetter.</p>
+                <div class="hero-buttons">
+                    <a href="#trending" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#categories" class="btn btn-outline">Explore Categories</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>10k+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>100%</h3>
+                        <p>Original Quality</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1470&auto=format&fit=crop"
+                    alt="Fashion Model" class="floating-img">
+                <div class="glass-card price-tag">
+                    <i class="fa-solid fa-star"></i>
+                    <div>
+                        <p class="tag-title">Top Rated</p>
+                        <p class="tag-desc">Premium Collection</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by <span class="gradient-text">Category</span></h2>
+                <p>Browse through our exquisite selection of top-tier products.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card"
+                    style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1470&auto=format&fit=crop');">
+                    <div class="category-content">
+                        <h3>Men's Wear</h3>
+                        <a href="#" class="btn-text">View Collection <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card"
+                    style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1440&auto=format&fit=crop');">
+                    <div class="category-content">
+                        <h3>Women's Wear</h3>
+                        <a href="#" class="btn-text">View Collection <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card"
+                    style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?q=80&w=1470&auto=format&fit=crop');">
+                    <div class="category-content">
+                        <h3>Accessories</h3>
+                        <a href="#" class="btn-text">View Collection <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="trending" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trending <span class="gradient-text">Now</span></h2>
+                <p>Top-selling styles that everyone is talking about.</p>
+            </div>
+
+            <div class="product-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">New Arrivals</button>
+                <button class="filter-btn">Best Sellers</button>
+                <button class="filter-btn">Featured</button>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1480&auto=format&fit=crop"
+                            alt="Product" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <h3 class="product-title">Premium White T-Shirt</h3>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current-price">$30.00</span>
+                                <span class="old-price">$45.00</span>
+                            </div>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=1472&auto=format&fit=crop"
+                            alt="Product" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3 class="product-title">Classic Leather Jacket</h3>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current-price">$120.00</span>
+                            </div>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=1412&auto=format&fit=crop"
+                            alt="Product" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <h3 class="product-title">Urban Sneakers</h3>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current-price">$85.00</span>
+                            </div>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1399&auto=format&fit=crop"
+                            alt="Product" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fa-regular fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Smart Watch Limited</h3>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current-price">$199.00</span>
+                            </div>
+                            <button class="add-to-cart-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline" style="margin-top: 2rem;">Load More Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fa-solid fa-gem"></i> Luxe<span>Store</span>
+                    </a>
+                    <p>Your one-stop destination for premium quality and trending fashion. Experience shopping like
+                        never before.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Shop Categories</a></li>
+                        <li><a href="#trending">Trending Products</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Join Our Newsletter</h3>
+                    <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault()">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeStore E-Commerce. Built for Shafiullah. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
